@@ -27,6 +27,11 @@ bereits auf die neue Domain.
 - `/layouts/v3-herbstwaerme-navy-blog-*.html`, `impressum.html`,
   `datenschutz.html` — Unterseiten, bleiben in `/layouts/`, verlinken
   per `../` zurück zur Startseite (siehe Header-Routine unten).
+- `/lehrgang/` — eigenständige Lern-App «Bit & Blende» (Informatik ×
+  Fotografie) mit eigenem Design, Manifest und Service Worker. Gehört
+  nicht zum Portfolio-Look, ist `noindex` und in `robots.txt`
+  ausgeschlossen. Regeln zum Erhalt des Lernfortschritts bei Updates:
+  siehe `lehrgang/README.md`.
 - `cookie-consent.js` ermittelt den Link zur Datenschutzerklärung
   dynamisch über `document.currentScript.src` (nicht mehr hartkodiert
   `datenschutz.html`) — funktioniert dadurch unabhängig davon, ob das

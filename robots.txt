@@ -12,5 +12,6 @@ Disallow: /layouts/v3b-cinematic-frame.html
 Disallow: /layouts/v3b-cinematic-frame-blogartikel.html
 Disallow: /layouts/v3c-ruhiger-fluss.html
 Disallow: /layouts/v3c-ruhiger-fluss-blogartikel.html
+Disallow: /lehrgang/
 
 Sitemap: https://www.picture-p.ch/sitemap.xml
